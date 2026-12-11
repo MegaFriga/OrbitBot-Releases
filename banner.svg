@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050914"/><stop offset="0.6" stop-color="#0b1a36"/><stop offset="1" stop-color="#2a0f2e"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffb94d" stop-opacity="0.9"/><stop offset="1" stop-color="#ffb94d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <circle cx="1020" cy="70" r="150" fill="url(#sun)"/>
+  <g fill="#ffffff">
+    <circle cx="60" cy="40" r="1.6"/><circle cx="140" cy="230" r="1"/><circle cx="230" cy="70" r="1.2"/><circle cx="330" cy="260" r="1.8"/>
+    <circle cx="420" cy="35" r="1"/><circle cx="520" cy="250" r="1.2"/><circle cx="640" cy="45" r="1.6"/><circle cx="730" cy="230" r="1"/>
+    <circle cx="800" cy="90" r="1.2"/><circle cx="860" cy="270" r="1.6"/><circle cx="960" cy="200" r="1"/><circle cx="1140" cy="240" r="1.8"/>
+    <circle cx="90" cy="150" r="1"/><circle cx="1090" cy="150" r="1.2"/><circle cx="580" cy="110" r="0.9"/>
+  </g>
+  <ellipse cx="920" cy="165" rx="150" ry="48" fill="none" stroke="#40dfff" stroke-opacity="0.45" stroke-width="2" transform="rotate(-18 920 165)"/>
+  <g transform="translate(920 165) rotate(-18)">
+    <path d="M70 0 L-30 -34 L-12 -10 L-52 -16 L-40 0 L-52 16 L-12 10 L-30 34 Z" fill="#cfe9ff" stroke="#40dfff" stroke-width="2"/>
+    <path d="M-52 -8 L-120 0 L-52 8 Z" fill="#40dfff" opacity="0.7"/>
+  </g>
+  <text x="80" y="165" font-family="Segoe UI, Arial, sans-serif" font-size="92" font-weight="800" fill="#ffffff">Orbit<tspan fill="#40dfff">Bot</tspan></text>
+  <text x="84" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#a9bcd8">Farm · Missions · Gates · Clan — for DarkOrbit Offline</text>
+</svg>
