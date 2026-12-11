@@ -69,8 +69,7 @@ Keep the OrbitBot window open while you use it. Do not minimize the game window 
 
 ## 🔧 OrbitUpgrades
 
-Do you only want to upgrade your items? **OrbitUpgrades** is a small separate program for that. It does not fly or shoot. Do not run it at the same time as the bot.
-
+Do you only want to upgrade your items? **OrbitUpgrades** is a small separate program for that. It does not fly or shoot. Download `OrbitUpgrades_Release.zip` from the [latest release](https://github.com/MegaFriga/OrbitBot-Releases/releases/latest). Do not run it at the same time as the bot.
 ## ❓ FAQ
 
 **Does the bot update itself?**
